@@ -10,7 +10,7 @@ The audio processing that I would like to develop are for example the reverb and
 
 The final test is to be able to plug a guitar to the USB audio interface and to hear the processed sound through a speaker connected to the output of the audio interface.
 
-If it is not possible to perform these processings 
+If it is not possible to perform these processings in real time with the ALSA API, the plan will be to try to build a Real-Time Kernel and perform the processings in a kernel module
 
 
 # Target Build System
