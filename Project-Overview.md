@@ -24,14 +24,11 @@ TBD: Mention the new content you plan to cover with your assignment, separating 
 TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+All the code ( Yocto and Application ) will be hosted in this github repo : https://github.com/sbaans/assignment-final-project-sbaans/tree/main
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+The Application code and the yocto patches (if needed) will be hosted in a **meta-aesd** layer :  https://github.com/sbaans/assignment-final-project-sbaans/tree/main/meta-aesd
 
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+The schedule page is here : https://github.com/sbaans/assignment-final-project-sbaans/wiki/Schedule-Page
