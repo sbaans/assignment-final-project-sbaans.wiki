@@ -13,6 +13,6 @@
 | Sprint 1     | :x:  | sbaans              | [Build Basic Yocto for Raspberry Pi 4](https://github.com/sbaans/assignment-final-project-sbaans/issues/2) |
 | Sprint 1     | :x:       | sbaans              | [Add ALSA ( Audio Driver ) to the yocto build](https://github.com/sbaans/assignment-final-project-sbaans/issues/3) |
 | Sprint 1     | :x:                | sbaans              | [Test the audio with Focusrite Scarlett audio interface](https://github.com/sbaans/assignment-final-project-sbaans/issues/4) |
-| Sprint 2     | :x:       | sbaans              | [Add User space Audio processing] |
-| Sprint 3     | :x:       | sbaans              | [Build a Real-Time Kernel] |
-| Sprint 3     | :x:       | sbaans              | [Move the audio processing to a Kernel Module] |
+| Sprint 2     | :x:       | sbaans              | [Add User space Audio processing](https://github.com/sbaans/assignment-final-project-sbaans/issues/new) |
+| Sprint 3     | :x:       | sbaans              | [Build a Real-Time Kernel](https://github.com/sbaans/assignment-final-project-sbaans/issues/new) |
+| Sprint 3     | :x:       | sbaans              | [Move the audio processing to a Kernel Module](https://github.com/sbaans/assignment-final-project-sbaans/issues/new) |
