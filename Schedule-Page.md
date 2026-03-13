@@ -12,9 +12,9 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:  | Seb              | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
-| Sprint 1     | :red_circle:       | Seb              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
-| Sprint 1     | :x:                | Seb              | [DansAESDAwesomeApp initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
-| Sprint 2     | :red_circle:       | Seb              | [Add feature XYZ2 to DansAESDAwesomeApp](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4) |
-| Sprint 2     | :red_circle:       | Seb              | [DansAESDAwesomeApp Integration with project XYZ1 ](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
-| Sprint 3     | :red_circle:       | Seb              | [DansAESDAwesomeApp add feature XYZ3](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
+| Sprint 1     | :x:  | sbaans              | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
+| Sprint 1     | :x:       | sbaans              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
+| Sprint 1     | :x:                | sbaans              | [DansAESDAwesomeApp initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
+| Sprint 2     | :x:       | sbaans              | [Add feature XYZ2 to DansAESDAwesomeApp](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4) |
+| Sprint 2     | :x:       | sbaans              | [DansAESDAwesomeApp Integration with project XYZ1 ](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/5) |
+| Sprint 3     | :x:       | sbaans              | [DansAESDAwesomeApp add feature XYZ3](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/6) |
