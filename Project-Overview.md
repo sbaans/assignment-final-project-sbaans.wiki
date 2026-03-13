@@ -9,10 +9,10 @@ Include at least one block diagram showing all hardware components and interacti
 The build of the system will be done with **Yocto Kirkstone**
 
 # Hardware Platform
-The Hardware platform that will be used is the Raspberry Pi 4 model B
+The Hardware platform that will be used is the **Raspberry Pi 4 model B**
 
 # Open Source Projects Used
-The ALSA Audio Driver ( https://www.alsa-project.org/wiki/Documentation ) will be used to get the audio samples from the audio interface and then play them back after processing.
+The **ALSA Audio Driver** ( https://www.alsa-project.org/wiki/Documentation ) will be used to get the audio samples from the audio interface and then play them back after processing.
 
 
 # Previously Discussed Content
