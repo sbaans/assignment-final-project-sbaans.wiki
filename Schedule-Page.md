@@ -10,7 +10,7 @@
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :x:  | sbaans              | [Yocto Environment Setup](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/1) |
+| Sprint 1     | :x:  | sbaans              | [Build Basic Yocto for Raspberry Pi 4](https://github.com/sbaans/assignment-final-project-sbaans/issues/2) |
 | Sprint 1     | :x:       | sbaans              | [Package XYZ1 Addition](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/2) |
 | Sprint 1     | :x:                | sbaans              | [DansAESDAwesomeApp initial implementation](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/3) |
 | Sprint 2     | :x:       | sbaans              | [Add feature XYZ2 to DansAESDAwesomeApp](https://github.com/cu-ecen-5013/final-project-assignment-dwalkes/issues/4) |
