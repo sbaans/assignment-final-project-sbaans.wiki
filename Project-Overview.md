@@ -1,7 +1,16 @@
 
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+The goal of the project is to be able to perform real-time audio processing on the Raspberry Pi 4
+
+The audio hardware management is not great on the Raspberry Pi so I will use an USB audio interface to acquire and play-back the sound samples.
+
+The ALSA audio driver will be added to the system and at first I will try to use the ALSA API to get the samples and the process them in a User Space apllication before play them back.
+
+The audio processing that I would like to develop are for example the reverb and the delay.
+
+The final test is to be able to plug a guitar to the USB audio interface and to hear the processed sound through a speaker connected to the output of the audio interface.
+
+If it is not possible to perform these processings 
 
 
 # Target Build System
@@ -9,6 +18,8 @@ The build of the system will be done with **Yocto Kirkstone**
 
 # Hardware Platform
 The Hardware platform that will be used is the **Raspberry Pi 4 model B**
+
+An USB audio interface will be used to manage the audio input/output : the **Focusrite Scarlett** 
 
 # Open Source Projects Used
 The **ALSA Audio Driver** ( https://www.alsa-project.org/wiki/Documentation ) will be used to get the audio samples from the audio interface and then play them back after processing.
