@@ -21,8 +21,8 @@ TBD: Mention any content covered in previous assignments, lectures, or book sect
 TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
-
+Inspiration : https://github.com/cu-ecen-aeld/final-project-sota6640/wiki/Project-Overview-%E2%80%90-Audio-EQ-Driver  
+Help to build yocto for Raspberry Pi : https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi   
 # Source Code Organization
 
 All the code ( Yocto and Application ) will be hosted in this github repo : https://github.com/sbaans/assignment-final-project-sbaans/tree/main
