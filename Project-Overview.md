@@ -6,7 +6,7 @@ The audio hardware management is not great on the Raspberry Pi so I will use an 
 
 The ALSA audio driver will be added to the system and at first I will try to use the ALSA API to get the samples and the process them in a User Space apllication before play them back.
 
-The audio processing that I would like to develop are for example the reverb and the delay.
+The audio processing that I would like to develop are for example the distorsion, the reverb and the delay.
 
 The final test is to be able to plug a guitar to the USB audio interface and to hear the processed sound through a speaker connected to the output of the audio interface.
 
