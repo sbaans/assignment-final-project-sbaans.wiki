@@ -31,6 +31,9 @@ An USB audio interface will be used to manage the audio input/output : the **Foc
 # Open Source Projects Used
 The **ALSA Audio Driver** ( https://www.alsa-project.org/wiki/Documentation ) will be used to get the audio samples from the audio interface and then play them back after processing.
 
+# Previous Content
+
+No Previous content used.
 
 # New Content
 * Yocto build Kirkstone for Raspberry Pi 4
