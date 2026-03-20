@@ -1,12 +1,12 @@
 
 # Overview
-The goal of the project is to be able to perform real-time audio processing on the Raspberry Pi 4
+The goal of the project is to be able to perform real-time **audio processing** on the **Raspberry Pi 4**
 
 The audio hardware management is not great on the Raspberry Pi so I will use an USB audio interface to acquire and play-back the sound samples.
 
-The ALSA audio driver will be added to the system and at first I will try to use the ALSA API to get the samples and the process them in a User Space apllication before play them back.
+The **ALSA audio driver** will be added to the system and at first I will try to use the ALSA API to get the samples and the process them in a User Space apllication before play them back.
 
-The audio processing that I would like to develop are for example the distorsion, the reverb and the delay.
+The audio processing that I would like to develop are for example the distorsion, the reverb and the delay. That development surely will used some kind of circular buffers ( new content ) to manage the audio samples. 
 
 The final test is to be able to plug a guitar to the USB audio interface and to hear the processed sound through a speaker connected to the output of the audio interface.
 
@@ -14,6 +14,8 @@ The final test is to be able to plug a guitar to the USB audio interface and to 
 
 
 If it is not possible to perform these processings in real time with the ALSA API, the plan will be to try to build a Real-Time Kernel and perform the processings in a kernel module
+
+This project was mainly inspired by a previous project using BuildRoot, ALSA API and the audio component of Raspberry Pi. ( https://github.com/cu-ecen-aeld/final-project-sota6640/wiki/Project-Overview-%E2%80%90-Audio-EQ-Driver )
 
 
 # Target Build System
