@@ -46,7 +46,7 @@ No Previous content used.
 Inspiration : https://github.com/cu-ecen-aeld/final-project-sota6640/wiki/Project-Overview-%E2%80%90-Audio-EQ-Driver  
 Help to build yocto for Raspberry Pi : https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi   
 # Source Code Organization
-
+Only one student ( sbaans ) will work on this project.  
 All the code ( Yocto and Application ) will be hosted in this github repo : https://github.com/sbaans/assignment-final-project-sbaans/tree/main
 
 The Application code and the yocto patches (if needed) will be hosted in a **meta-aesd** layer :  https://github.com/sbaans/assignment-final-project-sbaans/tree/main/meta-aesd
