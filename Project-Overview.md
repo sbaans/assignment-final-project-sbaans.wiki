@@ -22,6 +22,10 @@ The build of the system will be done with **Yocto Kirkstone**
 # Hardware Platform
 The Hardware platform that will be used is the **Raspberry Pi 4 model B**
 
+It is supported ans there is a wiki to build Yocto for it :
+
+Build yocto for Raspberry Pi : https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/Build-basic-YOCTO-image-for-RaspberryPi  
+
 An USB audio interface will be used to manage the audio input/output : the **Focusrite Scarlett** 
 
 # Open Source Projects Used
