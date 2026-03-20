@@ -35,7 +35,7 @@ The **ALSA Audio Driver** ( https://www.alsa-project.org/wiki/Documentation ) wi
 
 # Previous Content
 
-No Previous content used.
+The meta-aesd layer structure and the build system script ( build.sh ) 
 
 # New Content
 * Yocto build Kirkstone for Raspberry Pi 4
