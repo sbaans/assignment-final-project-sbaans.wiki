@@ -10,6 +10,9 @@ The audio processing that I would like to develop are for example the distorsion
 
 The final test is to be able to plug a guitar to the USB audio interface and to hear the processed sound through a speaker connected to the output of the audio interface.
 
+![FinalProjectOverview](https://github.com/user-attachments/assets/90ac548b-39d7-4375-b9c5-be09e07a25a6)
+
+
 If it is not possible to perform these processings in real time with the ALSA API, the plan will be to try to build a Real-Time Kernel and perform the processings in a kernel module
 
 
@@ -25,11 +28,10 @@ An USB audio interface will be used to manage the audio input/output : the **Foc
 The **ALSA Audio Driver** ( https://www.alsa-project.org/wiki/Documentation ) will be used to get the audio samples from the audio interface and then play them back after processing.
 
 
-# Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
-
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+* Yocto build Kirkstone for Raspberry Pi 4
+* Use of ALSA API
+* Development of simple Audio Processing algorithms in  User Space ( use of circular buffers )
 
 # Shared Material
 Inspiration : https://github.com/cu-ecen-aeld/final-project-sota6640/wiki/Project-Overview-%E2%80%90-Audio-EQ-Driver  
