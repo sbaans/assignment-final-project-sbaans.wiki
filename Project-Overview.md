@@ -19,7 +19,7 @@ This project was mainly inspired by a previous project using BuildRoot, ALSA API
 
 
 # Target Build System
-The build of the system will be done with **Yocto Kirkstone**
+The build of the system will be done with **Yocto Scarthgap**
 
 # Hardware Platform
 The Hardware platform that will be used is the **Raspberry Pi 4 model B**
