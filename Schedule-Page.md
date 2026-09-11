@@ -14,7 +14,7 @@
 | Sprint 1     | :heavy_check_mark:       | sbaans              | [Add ALSA ( Audio Driver ) to the yocto build](https://github.com/sbaans/assignment-final-project-sbaans/issues/3) |
 | Sprint 1     | :heavy_check_mark:                | sbaans              | [Test the audio with Focusrite Scarlett audio interface](https://github.com/sbaans/assignment-final-project-sbaans/issues/4) |
 | Sprint 2     | :x:       | sbaans              | [Put all the changes in meta-aesd](https://github.com/sbaans/assignment-final-project-sbaans/issues/5) |
-| Sprint 2     | :x:       | sbaans              | [Test the audio recording through Focsurite USB Audio card](https://github.com/sbaans/assignment-final-project-sbaans/issues/6) |
+| Sprint 2     | :heavy_check_mark:       | sbaans              | [Test the audio recording through Focsurite USB Audio card](https://github.com/sbaans/assignment-final-project-sbaans/issues/6) |
 | Sprint 2     | :x:       | sbaans              | [Add User space Audio processing](https://github.com/sbaans/assignment-final-project-sbaans/issues/new) |
 | Sprint 3     | :x:       | sbaans              | [Build a Real-Time Kernel](https://github.com/sbaans/assignment-final-project-sbaans/issues/new) |
 | Sprint 3     | :x:       | sbaans              | [Move the audio processing to a Kernel Module](https://github.com/sbaans/assignment-final-project-sbaans/issues/new) |
