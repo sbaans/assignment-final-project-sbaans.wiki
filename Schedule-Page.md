@@ -16,5 +16,7 @@
 | Sprint 2     | :heavy_check_mark:       | sbaans              | [Put all the changes in meta-aesd](https://github.com/sbaans/assignment-final-project-sbaans/issues/5) |
 | Sprint 2     | :heavy_check_mark:       | sbaans              | [Test the audio recording through Focsurite USB Audio card](https://github.com/sbaans/assignment-final-project-sbaans/issues/6) |
 | Sprint 2     | :x:       | sbaans              | [Write a C program to record sound with ALSA API](https://github.com/sbaans/assignment-final-project-sbaans/issues/9) |
+| Sprint 3     | :x:       | sbaans              | [Audio Processing with ALSA API](https://github.com/sbaans/assignment-final-project-sbaans/issues/new) |
+| Sprint 3     | :x:       | sbaans              | [Move the audio processing to a Kernel Module](https://github.com/sbaans/assignment-final-project-sbaans/issues/new) |
 | Sprint 3     | :x:       | sbaans              | [Build a Real-Time Kernel](https://github.com/sbaans/assignment-final-project-sbaans/issues/new) |
 | Sprint 3     | :x:       | sbaans              | [Move the audio processing to a Kernel Module](https://github.com/sbaans/assignment-final-project-sbaans/issues/new) |
